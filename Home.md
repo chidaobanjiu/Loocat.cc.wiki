@@ -1,1 +1,1 @@
-Welcome to the mana2077 wiki!
+Welcome to the loocat wiki!
