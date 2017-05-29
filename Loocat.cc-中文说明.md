@@ -25,3 +25,7 @@
 - [Flask]:    http://flask.pocoo.org/
 - [Bootstrap]:    http://getbootstrap.com/
 - [trophy]:     https://github.com/thomasvaeth/trophy-jekyll
+
+#### 授权
+
+Trophy is licensed under the MIT License.
